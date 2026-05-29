@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxury Glasses</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:linear-gradient(to bottom,#f7f1e3,#d8c3a5);
+font-family:'Poppins',sans-serif;
+overflow-x:hidden;
+}
+
+/* Musik */
+
+audio{
+display:none;
+}
+
+/* Background animasi */
+
+.bg{
+position:fixed;
+width:100%;
+height:100%;
+overflow:hidden;
+z-index:-1;
+}
+
+.bg span{
+position:absolute;
+display:block;
+width:25px;
+height:25px;
+background:rgba(139,94,60,0.2);
+animation:animate 15s linear infinite;
+bottom:-150px;
+border-radius:50%;
+}
+
+.bg span:nth-child(1){
+left:10%;
+width:60px;
+height:60px;
+animation-duration:12s;
+}
+
+.bg span:nth-child(2){
+left:30%;
+animation-duration:18s;
+}
+
+.bg span:nth-child(3){
+left:50%;
+width:80px;
+height:80px;
+animation-duration:20s;
+}
+
+.bg span:nth-child(4){
+left:70%;
+animation-duration:15s;
+}
+
+.bg span:nth-child(5){
+left:90%;
+width:50px;
+height:50px;
+animation-duration:17s;
+}
+
+@keyframes animate{
+0%{
+transform:translateY(0) rotate(0deg);
+opacity:1;
+}
+100%{
+transform:translateY(-110vh) rotate(360deg);
+opacity:0;
+}
+}
+
+/* Judul */
+
+.title{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.title h1{
+font-size:90px;
+font-family:'Cinzel',serif;
+color:#8b5e3c;
+letter-spacing:8px;
+animation:zoom 3s infinite alternate;
+}
+
+.title p{
+margin-top:15px;
+font-size:22px;
+color:#6d4c41;
+letter-spacing:3px;
+}
+
+@keyframes zoom{
+from{
+transform:scale(1);
+}
+to{
+transform:scale(1.05);
+}
+}
+
+/* Produk */
+
+.container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:35px;
+padding:50px;
+}
+
+/* Card */
+
+.card{
+background:#fffaf3;
+border-radius:25px;
+padding:25px;
+text-align:center;
+position:relative;
+overflow:hidden;
+transition:0.5s;
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.card:hover{
+transform:translateY(-15px) scale(1.03);
+box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* Gambar */
+
+.card img{
+width:100%;
+height:160px;
+object-fit:contain;
+animation:float 3s ease-in-out infinite;
+transition:0.5s;
+}
+
+.card:hover img{
+transform:scale(1.1) rotate(-3deg);
+}
+
+@keyframes float{
+0%,100%{
+transform:translateY(0);
+}
+50%{
+transform:translateY(-12px);
+}
+}
+
+/* Brand */
+
+.brand{
+font-size:40px;
+font-family:'Cinzel',serif;
+margin-top:15px;
+color:#5d4037;
+}
+
+.code{
+margin-top:10px;
+color:#8d6e63;
+font-size:15px;
+}
+
+.price{
+margin-top:10px;
+font-size:28px;
+font-weight:bold;
+color:#8b5e3c;
+}
+
+/* Icons */
+
+.icons{
+position:absolute;
+top:-60px;
+left:50%;
+transform:translateX(-50%);
+display:flex;
+gap:12px;
+transition:0.5s;
+}
+
+.card:hover .icons{
+top:20px;
+}
+
+.icons i{
+background:#8b5e3c;
+color:white;
+padding:13px;
+border-radius:50%;
+cursor:pointer;
+transition:0.3s;
+}
+
+.icons i:hover{
+background:#d8c3a5;
+color:#5d4037;
+transform:scale(1.2);
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:40px;
+font-size:18px;
+color:#6d4c41;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Musik -->
+<audio autoplay loop>
+<source src="lagu.mp3"> type= "audio/mpeg">
+</audio>
+
+<!-- Background -->
+<div class="bg">
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+</div>
+
+<!-- Hero -->
+<section class="title">
+<h1>LUXURY GLASSES</h1>
+<p>Elegant • Fashion • Premium Collection</p>
+</section>
+
+<!-- Produk -->
+<div class="container">
+
+<div class="card">
+
+<div class="icons">
+<i class="fa-solid fa-cart-shopping"></i>
+<i class="fa-solid fa-heart"></i>
+<i class="fa-solid fa-eye"></i>
+</div>
+
+<img src="miumiumiu-removebg-preview.png">
+
+<div class="brand">MIU MIU</div>
+<div class="code">OMU 09WS VAU06B 53</div>
+<div class="price">12.290,99₺</div>
+
+</div>
+
+<div class="card">
+
+<div class="icons">
+<i class="fa-solid fa-cart-shopping"></i>
+<i class="fa-solid fa-heart"></i>
+<i class="fa-solid fa-eye"></i>
+</div>
+
+<img src="celinee-removebg-preview.png">
+
+<div class="brand">CELINE</div>
+<div class="code">01 CL 40235U</div>
+<div class="price">21.600,00₺</div>
+
+</div>
+
+<div class="card">
+
+<div class="icons">
+<i class="fa-solid fa-cart-shopping"></i>
+<i class="fa-solid fa-heart"></i>
+<i class="fa-solid fa-eye"></i>
+</div>
+
+<img src="pradaa-removebg-preview.png">
+
+<div class="brand">PRADA</div>
+<div class="code">A07S 16N5Y</div>
+<div class="price">14.999,00₺</div>
+
+</div>
+
+<div class="card">
+
+<div class="icons">
+<i class="fa-solid fa-cart-shopping"></i>
+<i class="fa-solid fa-heart"></i>
+<i class="fa-solid fa-eye"></i>
+</div>
+<img src="mangoo-removebg-preview.png">
+
+
+<div class="brand">MANGO</div>
+<div class="code">17011136</div>
+<div class="price">1.399,99₺</div>
+
+</div>
+
+</div>
+
+<footer>
+Luxury Collection 2026 ✨
+</footer>
+
+</body>
+</html>
